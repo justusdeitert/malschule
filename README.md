@@ -1,4 +1,4 @@
-# Malschule Susanne Merten
+# Malschule Merten
 
 [![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Sass](https://img.shields.io/badge/Sass-1.x-CC6699?style=flat&logo=sass&logoColor=white)](https://sass-lang.com/)
