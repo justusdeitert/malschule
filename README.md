@@ -12,9 +12,10 @@ Website for **"Malen in der alten Dorfschule"** — an art school in Neuhof/Lams
 
 ## Tech Stack
 
-- **Build Tool:** [Vite](https://vitejs.dev/) — fast dev server with HMR
+- **Build Tool:** [Vite](https://vitejs.dev/) with HMR
 - **Styling:** SCSS with custom fonts
 - **SEO:** Open Graph, Twitter Cards, JSON-LD structured data
+- **Hosting:** [Coolify](https://coolify.io/) with auto deploy on push to `main`
 
 ## Development
 
